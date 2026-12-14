@@ -1,2 +1,1 @@
-name: Python CI Pipeline
 
